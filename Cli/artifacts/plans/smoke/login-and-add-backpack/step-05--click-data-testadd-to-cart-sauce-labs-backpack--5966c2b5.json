@@ -1,0 +1,16 @@
+{
+  "Actions": [
+    {
+      "Action": "click",
+      "Selector": {
+        "Strategy": "dataTestId",
+        "Name": null,
+        "Value": "add-to-cart-sauce-labs-backpack"
+      },
+      "Value": null,
+      "IsSecret": false
+    }
+  ],
+  "Rationale": "deterministic-click",
+  "ApiActions": null
+}

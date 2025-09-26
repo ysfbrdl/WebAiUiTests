@@ -1,0 +1,52 @@
+{
+  "Actions": [
+    {
+      "Action": "goto",
+      "Selector": null,
+      "Value": "/",
+      "IsSecret": false
+    },
+    {
+      "Action": "type",
+      "Selector": {
+        "Strategy": "css",
+        "Name": "input",
+        "Value": "username"
+      },
+      "Value": "standard_user",
+      "IsSecret": false
+    },
+    {
+      "Action": "type",
+      "Selector": {
+        "Strategy": "css",
+        "Name": "input",
+        "Value": "password"
+      },
+      "Value": "your_password",
+      "IsSecret": true
+    },
+    {
+      "Action": "click",
+      "Selector": {
+        "Strategy": "role",
+        "Name": "button",
+        "Value": "Login"
+      },
+      "Value": null,
+      "IsSecret": false
+    },
+    {
+      "Action": "waitForVisible",
+      "Selector": {
+        "Strategy": "css",
+        "Name": "div",
+        "Value": "products"
+      },
+      "Value": null,
+      "IsSecret": false
+    }
+  ],
+  "Rationale": null,
+  "ApiActions": null
+}

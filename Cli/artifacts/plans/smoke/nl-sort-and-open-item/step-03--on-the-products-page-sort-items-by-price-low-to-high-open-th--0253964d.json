@@ -1,0 +1,62 @@
+{
+  "Actions": [
+    {
+      "Action": "waitForVisible",
+      "Selector": {
+        "Strategy": "dataTestId",
+        "Name": null,
+        "Value": "product-sort-container"
+      },
+      "Value": null,
+      "IsSecret": false
+    },
+    {
+      "Action": "select",
+      "Selector": {
+        "Strategy": "dataTestId",
+        "Name": null,
+        "Value": "product-sort-container"
+      },
+      "Value": "lohi",
+      "IsSecret": false
+    },
+    {
+      "Action": "click",
+      "Selector": {
+        "Strategy": "role",
+        "Name": "link",
+        "Value": "Sauce Labs Bolt T-Shirt"
+      },
+      "Value": null,
+      "IsSecret": false
+    },
+    {
+      "Action": "waitForUrlContains",
+      "Selector": null,
+      "Value": "/inventory-item.html",
+      "IsSecret": false
+    },
+    {
+      "Action": "click",
+      "Selector": {
+        "Strategy": "dataTestId",
+        "Name": null,
+        "Value": "add-to-cart"
+      },
+      "Value": null,
+      "IsSecret": false
+    },
+    {
+      "Action": "click",
+      "Selector": {
+        "Strategy": "dataTestId",
+        "Name": null,
+        "Value": "shopping-cart-link"
+      },
+      "Value": null,
+      "IsSecret": false
+    }
+  ],
+  "Rationale": "deterministic-nl-sort-open-add-cart",
+  "ApiActions": null
+}

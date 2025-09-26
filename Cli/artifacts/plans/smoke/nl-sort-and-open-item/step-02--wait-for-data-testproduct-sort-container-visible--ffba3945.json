@@ -1,0 +1,16 @@
+{
+  "Actions": [
+    {
+      "Action": "waitForVisible",
+      "Selector": {
+        "Strategy": "dataTestId",
+        "Name": null,
+        "Value": "product-sort-container"
+      },
+      "Value": null,
+      "IsSecret": false
+    }
+  ],
+  "Rationale": "deterministic-wait",
+  "ApiActions": null
+}

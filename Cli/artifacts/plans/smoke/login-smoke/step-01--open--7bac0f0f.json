@@ -1,0 +1,12 @@
+{
+  "Actions": [
+    {
+      "Action": "goto",
+      "Selector": null,
+      "Value": "/",
+      "IsSecret": false
+    }
+  ],
+  "Rationale": "deterministic-open",
+  "ApiActions": null
+}

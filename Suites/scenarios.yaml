@@ -1,0 +1,60 @@
+
+
+# Suites/scenarios.yaml  (Use SPACES; not TABS)
+
+# - name: Login Smoke
+#   suite: [Smoke, Auth]
+#   steps:
+#     - "Open '/'"
+#     - "Type 'standard_user' into [data-test=username]"
+#     - "Type secret('$env:SAUCE_PASSWORD') into [data-test=password]"
+#     - "Click [data-test=login-button]"
+#   assertions:
+#     - "URL should contain '/inventory.html'"
+#     - "Expect to see text 'Products'"
+
+# - name: Add To Cart (Regression)
+#   suite: [Regression]
+#   preconditions:
+#     - "Open '/'"
+#     - "Type 'standard_user' into [data-test=username]"
+#     - "Type secret('$env:SAUCE_PASSWORD') into [data-test=password]"
+#     - "Click [data-test=login-button]"
+#   steps:
+#     - "Click [data-test=add-to-cart-sauce-labs-backpack]"
+#     - "Click .shopping_cart_link"
+#   assertions:
+#     - "URL should contain '/cart.html'"
+#     - "Expect to see text 'Your Cart'"
+
+# - name: Login and Add Backpack
+#   suite: [Smoke]
+#   steps:
+#     - "Open '/'"
+#     - "Type 'standard_user' into [data-test=username]"
+#     - "Type secret('$env:SAUCE_PASSWORD') into [data-test=password]"
+#     - "Click [data-test=login-button]"
+#     - "Click [data-test=add-to-cart-sauce-labs-backpack]"
+#     - "Click [data-test=shopping-cart-link]"
+#   assertions:
+#     - "URL should contain '/cart.html'"
+#     - "Expect to see text 'Your Cart'"
+
+- name: NL - Login and Add Backpack
+  suite: [Smoke]
+  steps:
+    - "login with standard_user and go to the products page"
+    - "add the backpack to cart and open the cart"
+  assertions:
+    - "URL should contain '/cart.html'"
+    - "Expect to see text 'Your Cart'"
+
+# - name: NL - Sort and Open Item
+#   suite: [Smoke]
+#   steps:
+#     - "login with standard_user and go to the products page"
+#     - "Wait for [data-test=product-sort-container] visible"
+#     - "on the products page, sort items by price low to high, open the details page of 'Sauce Labs Bolt T-Shirt', add it to cart, then go to the cart page"
+#   assertions:
+#     - "URL should contain '/cart.html'"
+#     - "Expect to see text 'Your Cart'"

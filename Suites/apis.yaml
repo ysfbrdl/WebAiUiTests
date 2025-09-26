@@ -1,0 +1,13 @@
+baseUrl: "https://test.api.yourdomain.com"
+endpoints:
+- name: CreateAccount
+method: POST
+path: /api/account
+body:
+username: "${user}"
+password: "${pass}"
+name: "${name}"
+saveAs: account
+- name: GetAccount
+method: GET
+path: /api/account/${account.id}

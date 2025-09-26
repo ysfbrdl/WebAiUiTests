@@ -1,0 +1,12 @@
+{
+  "Actions": [
+    {
+      "Action": "goto",
+      "Selector": null,
+      "Value": null,
+      "IsSecret": false
+    }
+  ],
+  "Rationale": null,
+  "ApiActions": null
+}

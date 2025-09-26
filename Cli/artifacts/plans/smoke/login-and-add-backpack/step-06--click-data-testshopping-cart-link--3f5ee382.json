@@ -1,0 +1,16 @@
+{
+  "Actions": [
+    {
+      "Action": "click",
+      "Selector": {
+        "Strategy": "dataTestId",
+        "Name": null,
+        "Value": "shopping-cart-link"
+      },
+      "Value": null,
+      "IsSecret": false
+    }
+  ],
+  "Rationale": "deterministic-click",
+  "ApiActions": null
+}

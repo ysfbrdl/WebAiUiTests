@@ -1,0 +1,16 @@
+{
+  "Actions": [
+    {
+      "Action": "type",
+      "Selector": {
+        "Strategy": "dataTestId",
+        "Name": null,
+        "Value": "username"
+      },
+      "Value": "standard_user",
+      "IsSecret": false
+    }
+  ],
+  "Rationale": "deterministic-type",
+  "ApiActions": null
+}

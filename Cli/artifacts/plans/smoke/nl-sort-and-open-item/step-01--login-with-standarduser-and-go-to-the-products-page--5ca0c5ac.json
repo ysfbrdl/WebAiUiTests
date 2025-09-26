@@ -1,0 +1,58 @@
+{
+  "Actions": [
+    {
+      "Action": "goto",
+      "Selector": null,
+      "Value": "/",
+      "IsSecret": false
+    },
+    {
+      "Action": "type",
+      "Selector": {
+        "Strategy": "dataTestId",
+        "Name": null,
+        "Value": "username"
+      },
+      "Value": "standard_user",
+      "IsSecret": false
+    },
+    {
+      "Action": "type",
+      "Selector": {
+        "Strategy": "dataTestId",
+        "Name": null,
+        "Value": "password"
+      },
+      "Value": "$env:SAUCE_PASSWORD",
+      "IsSecret": true
+    },
+    {
+      "Action": "click",
+      "Selector": {
+        "Strategy": "dataTestId",
+        "Name": null,
+        "Value": "login-button"
+      },
+      "Value": null,
+      "IsSecret": false
+    },
+    {
+      "Action": "waitForUrlContains",
+      "Selector": null,
+      "Value": "/inventory.html",
+      "IsSecret": false
+    },
+    {
+      "Action": "waitForVisible",
+      "Selector": {
+        "Strategy": "dataTestId",
+        "Name": null,
+        "Value": "product-sort-container"
+      },
+      "Value": null,
+      "IsSecret": false
+    }
+  ],
+  "Rationale": "deterministic-nl-login",
+  "ApiActions": null
+}
